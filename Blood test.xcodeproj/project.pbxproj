@@ -1,0 +1,606 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C768F6942EA10589007524BC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6932EA10589007524BC /* AppDelegate.swift */; };
+		C768F6962EA10589007524BC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6952EA10589007524BC /* SceneDelegate.swift */; };
+		C768F6982EA10589007524BC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6972EA10589007524BC /* ViewController.swift */; };
+		C768F69B2EA10589007524BC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C768F6992EA10589007524BC /* Main.storyboard */; };
+		C768F69D2EA1058C007524BC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C768F69C2EA1058C007524BC /* Assets.xcassets */; };
+		C768F6A02EA1058C007524BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C768F69E2EA1058C007524BC /* LaunchScreen.storyboard */; };
+		C768F6AB2EA1058D007524BC /* Blood_testTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6AA2EA1058D007524BC /* Blood_testTests.swift */; };
+		C768F6B52EA1058D007524BC /* Blood_testUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6B42EA1058D007524BC /* Blood_testUITests.swift */; };
+		C768F6B72EA1058D007524BC /* Blood_testUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C768F6B62EA1058D007524BC /* Blood_testUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C768F6A72EA1058D007524BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C768F6882EA10588007524BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C768F68F2EA10589007524BC;
+			remoteInfo = "Blood test";
+		};
+		C768F6B12EA1058D007524BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C768F6882EA10588007524BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C768F68F2EA10589007524BC;
+			remoteInfo = "Blood test";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C768F6902EA10589007524BC /* Blood test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Blood test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F6932EA10589007524BC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C768F6952EA10589007524BC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C768F6972EA10589007524BC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C768F69A2EA10589007524BC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C768F69C2EA1058C007524BC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C768F69F2EA1058C007524BC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C768F6A12EA1058C007524BC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C768F6A62EA1058D007524BC /* Blood testTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Blood testTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F6AA2EA1058D007524BC /* Blood_testTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Blood_testTests.swift; sourceTree = "<group>"; };
+		C768F6B02EA1058D007524BC /* Blood testUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Blood testUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C768F6B42EA1058D007524BC /* Blood_testUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Blood_testUITests.swift; sourceTree = "<group>"; };
+		C768F6B62EA1058D007524BC /* Blood_testUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Blood_testUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C768F68D2EA10589007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6A32EA1058D007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6AD2EA1058D007524BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C768F6872EA10588007524BC = {
+			isa = PBXGroup;
+			children = (
+				C768F6922EA10589007524BC /* Blood test */,
+				C768F6A92EA1058D007524BC /* Blood testTests */,
+				C768F6B32EA1058D007524BC /* Blood testUITests */,
+				C768F6912EA10589007524BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C768F6912EA10589007524BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6902EA10589007524BC /* Blood test.app */,
+				C768F6A62EA1058D007524BC /* Blood testTests.xctest */,
+				C768F6B02EA1058D007524BC /* Blood testUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C768F6922EA10589007524BC /* Blood test */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6932EA10589007524BC /* AppDelegate.swift */,
+				C768F6952EA10589007524BC /* SceneDelegate.swift */,
+				C768F6972EA10589007524BC /* ViewController.swift */,
+				C768F6992EA10589007524BC /* Main.storyboard */,
+				C768F69C2EA1058C007524BC /* Assets.xcassets */,
+				C768F69E2EA1058C007524BC /* LaunchScreen.storyboard */,
+				C768F6A12EA1058C007524BC /* Info.plist */,
+			);
+			path = "Blood test";
+			sourceTree = "<group>";
+		};
+		C768F6A92EA1058D007524BC /* Blood testTests */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6AA2EA1058D007524BC /* Blood_testTests.swift */,
+			);
+			path = "Blood testTests";
+			sourceTree = "<group>";
+		};
+		C768F6B32EA1058D007524BC /* Blood testUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C768F6B42EA1058D007524BC /* Blood_testUITests.swift */,
+				C768F6B62EA1058D007524BC /* Blood_testUITestsLaunchTests.swift */,
+			);
+			path = "Blood testUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C768F68F2EA10589007524BC /* Blood test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F6BA2EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood test" */;
+			buildPhases = (
+				C768F68C2EA10589007524BC /* Sources */,
+				C768F68D2EA10589007524BC /* Frameworks */,
+				C768F68E2EA10589007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Blood test";
+			productName = "Blood test";
+			productReference = C768F6902EA10589007524BC /* Blood test.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C768F6A52EA1058D007524BC /* Blood testTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F6BD2EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood testTests" */;
+			buildPhases = (
+				C768F6A22EA1058D007524BC /* Sources */,
+				C768F6A32EA1058D007524BC /* Frameworks */,
+				C768F6A42EA1058D007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C768F6A82EA1058D007524BC /* PBXTargetDependency */,
+			);
+			name = "Blood testTests";
+			productName = "Blood testTests";
+			productReference = C768F6A62EA1058D007524BC /* Blood testTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C768F6AF2EA1058D007524BC /* Blood testUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C768F6C02EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood testUITests" */;
+			buildPhases = (
+				C768F6AC2EA1058D007524BC /* Sources */,
+				C768F6AD2EA1058D007524BC /* Frameworks */,
+				C768F6AE2EA1058D007524BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C768F6B22EA1058D007524BC /* PBXTargetDependency */,
+			);
+			name = "Blood testUITests";
+			productName = "Blood testUITests";
+			productReference = C768F6B02EA1058D007524BC /* Blood testUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C768F6882EA10588007524BC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					C768F68F2EA10589007524BC = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					C768F6A52EA1058D007524BC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = C768F68F2EA10589007524BC;
+					};
+					C768F6AF2EA1058D007524BC = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = C768F68F2EA10589007524BC;
+					};
+				};
+			};
+			buildConfigurationList = C768F68B2EA10589007524BC /* Build configuration list for PBXProject "Blood test" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C768F6872EA10588007524BC;
+			productRefGroup = C768F6912EA10589007524BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C768F68F2EA10589007524BC /* Blood test */,
+				C768F6A52EA1058D007524BC /* Blood testTests */,
+				C768F6AF2EA1058D007524BC /* Blood testUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C768F68E2EA10589007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F6A02EA1058C007524BC /* LaunchScreen.storyboard in Resources */,
+				C768F69D2EA1058C007524BC /* Assets.xcassets in Resources */,
+				C768F69B2EA10589007524BC /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6A42EA1058D007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6AE2EA1058D007524BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C768F68C2EA10589007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F6982EA10589007524BC /* ViewController.swift in Sources */,
+				C768F6942EA10589007524BC /* AppDelegate.swift in Sources */,
+				C768F6962EA10589007524BC /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6A22EA1058D007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F6AB2EA1058D007524BC /* Blood_testTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C768F6AC2EA1058D007524BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C768F6B52EA1058D007524BC /* Blood_testUITests.swift in Sources */,
+				C768F6B72EA1058D007524BC /* Blood_testUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C768F6A82EA1058D007524BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C768F68F2EA10589007524BC /* Blood test */;
+			targetProxy = C768F6A72EA1058D007524BC /* PBXContainerItemProxy */;
+		};
+		C768F6B22EA1058D007524BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C768F68F2EA10589007524BC /* Blood test */;
+			targetProxy = C768F6B12EA1058D007524BC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C768F6992EA10589007524BC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C768F69A2EA10589007524BC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C768F69E2EA1058C007524BC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C768F69F2EA1058C007524BC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C768F6B82EA1058D007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C768F6B92EA1058D007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C768F6BB2EA1058D007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Blood test/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C768F6BC2EA1058D007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Blood test/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C768F6BE2EA1058D007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-testTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Blood test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Blood test";
+			};
+			name = Debug;
+		};
+		C768F6BF2EA1058D007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-testTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Blood test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Blood test";
+			};
+			name = Release;
+		};
+		C768F6C12EA1058D007524BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-testUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Blood test";
+			};
+			name = Debug;
+		};
+		C768F6C22EA1058D007524BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "practicum.Blood-testUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Blood test";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C768F68B2EA10589007524BC /* Build configuration list for PBXProject "Blood test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6B82EA1058D007524BC /* Debug */,
+				C768F6B92EA1058D007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F6BA2EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6BB2EA1058D007524BC /* Debug */,
+				C768F6BC2EA1058D007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F6BD2EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood testTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6BE2EA1058D007524BC /* Debug */,
+				C768F6BF2EA1058D007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C768F6C02EA1058D007524BC /* Build configuration list for PBXNativeTarget "Blood testUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C768F6C12EA1058D007524BC /* Debug */,
+				C768F6C22EA1058D007524BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C768F6882EA10588007524BC /* Project object */;
+}
